@@ -9,9 +9,16 @@ while True:
     name = input("Ingrese su nombre: ").title()
 
     if name in nota:
-     print(f"La nota de {name} es {nota[name]}")
-     break
+     puntuacion = nota[name]
+     if puntuacion >= 4.0:
+        print(f"La nota de {name} es {puntuacion}. ¡Aprobó!")
+        break
+     elif puntuacion<4.0:
+        print(f"La nota de {name} es {puntuacion}. Reprobó.")
+        break
     else:
      print("Alumno no encontrado")
+
+     
 
 
